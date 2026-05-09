@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='utf-8'?>
+<image width="16" height="16" mode="RGB">
+  <row y="0">
+    <pixel x="0" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="1" r="17" g="0" b="200" hex="#1100C8" />
+    <pixel x="2" r="34" g="0" b="80" hex="#220050" />
+    <pixel x="3" r="51" g="0" b="200" hex="#3300C8" />
+    <pixel x="4" r="68" g="0" b="80" hex="#440050" />
+    <pixel x="5" r="85" g="0" b="200" hex="#5500C8" />
+    <pixel x="6" r="102" g="0" b="80" hex="#660050" />
+    <pixel x="7" r="119" g="0" b="200" hex="#7700C8" />
+    <pixel x="8" r="136" g="0" b="80" hex="#880050" />
+    <pixel x="9" r="153" g="0" b="200" hex="#9900C8" />
+    <pixel x="10" r="170" g="0" b="80" hex="#AA0050" />
+    <pixel x="11" r="187" g="0" b="200" hex="#BB00C8" />
+    <pixel x="12" r="204" g="0" b="80" hex="#CC0050" />
+    <pixel x="13" r="221" g="0" b="200" hex="#DD00C8" />
+    <pixel x="14" r="238" g="0" b="80" hex="#EE0050" />
+    <pixel x="15" r="255" g="0" b="200" hex="#FF00C8" />
+  </row>
+  <row y="1">
+    <pixel x="0" r="0" g="17" b="200" hex="#0011C8" />
+    <pixel x="1" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="2" r="34" g="17" b="200" hex="#2211C8" />
+    <pixel x="3" r="51" g="17" b="80" hex="#331150" />
+    <pixel x="4" r="68" g="17" b="200" hex="#4411C8" />
+    <pixel x="5" r="85" g="17" b="80" hex="#551150" />
+    <pixel x="6" r="102" g="17" b="200" hex="#6611C8" />
+    <pixel x="7" r="119" g="17" b="80" hex="#771150" />
+    <pixel x="8" r="136" g="17" b="200" hex="#8811C8" />
+    <pixel x="9" r="153" g="17" b="80" hex="#991150" />
+    <pixel x="10" r="170" g="17" b="200" hex="#AA11C8" />
+    <pixel x="11" r="187" g="17" b="80" hex="#BB1150" />
+    <pixel x="12" r="204" g="17" b="200" hex="#CC11C8" />
+    <pixel x="13" r="221" g="17" b="80" hex="#DD1150" />
+    <pixel x="14" r="238" g="17" b="200" hex="#EE11C8" />
+    <pixel x="15" r="255" g="17" b="80" hex="#FF1150" />
+  </row>
+  <row y="2">
+    <pixel x="0" r="0" g="34" b="80" hex="#002250" />
+    <pixel x="1" r="17" g="34" b="200" hex="#1122C8" />
+    <pixel x="2" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="3" r="51" g="34" b="200" hex="#3322C8" />
+    <pixel x="4" r="68" g="34" b="80" hex="#442250" />
+    <pixel x="5" r="85" g="34" b="200" hex="#5522C8" />
+    <pixel x="6" r="102" g="34" b="80" hex="#662250" />
+    <pixel x="7" r="119" g="34" b="200" hex="#7722C8" />
+    <pixel x="8" r="136" g="34" b="80" hex="#882250" />
+    <pixel x="9" r="153" g="34" b="200" hex="#9922C8" />
+    <pixel x="10" r="170" g="34" b="80" hex="#AA2250" />
+    <pixel x="11" r="187" g="34" b="200" hex="#BB22C8" />
+    <pixel x="12" r="204" g="34" b="80" hex="#CC2250" />
+    <pixel x="13" r="221" g="34" b="200" hex="#DD22C8" />
+    <pixel x="14" r="238" g="34" b="80" hex="#EE2250" />
+    <pixel x="15" r="255" g="34" b="200" hex="#FF22C8" />
+  </row>
+  <row y="3">
+    <pixel x="0" r="0" g="51" b="200" hex="#0033C8" />
+    <pixel x="1" r="17" g="51" b="80" hex="#113350" />
+    <pixel x="2" r="34" g="51" b="200" hex="#2233C8" />
+    <pixel x="3" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="4" r="68" g="51" b="200" hex="#4433C8" />
+    <pixel x="5" r="85" g="51" b="80" hex="#553350" />
+    <pixel x="6" r="102" g="51" b="200" hex="#6633C8" />
+    <pixel x="7" r="119" g="51" b="80" hex="#773350" />
+    <pixel x="8" r="136" g="51" b="200" hex="#8833C8" />
+    <pixel x="9" r="153" g="51" b="80" hex="#993350" />
+    <pixel x="10" r="170" g="51" b="200" hex="#AA33C8" />
+    <pixel x="11" r="187" g="51" b="80" hex="#BB3350" />
+    <pixel x="12" r="204" g="51" b="200" hex="#CC33C8" />
+    <pixel x="13" r="221" g="51" b="80" hex="#DD3350" />
+    <pixel x="14" r="238" g="51" b="200" hex="#EE33C8" />
+    <pixel x="15" r="255" g="51" b="80" hex="#FF3350" />
+  </row>
+  <row y="4">
+    <pixel x="0" r="0" g="68" b="80" hex="#004450" />
+    <pixel x="1" r="17" g="68" b="200" hex="#1144C8" />
+    <pixel x="2" r="34" g="68" b="80" hex="#224450" />
+    <pixel x="3" r="51" g="68" b="200" hex="#3344C8" />
+    <pixel x="4" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="5" r="85" g="68" b="200" hex="#5544C8" />
+    <pixel x="6" r="102" g="68" b="80" hex="#664450" />
+    <pixel x="7" r="119" g="68" b="200" hex="#7744C8" />
+    <pixel x="8" r="136" g="68" b="80" hex="#884450" />
+    <pixel x="9" r="153" g="68" b="200" hex="#9944C8" />
+    <pixel x="10" r="170" g="68" b="80" hex="#AA4450" />
+    <pixel x="11" r="187" g="68" b="200" hex="#BB44C8" />
+    <pixel x="12" r="204" g="68" b="80" hex="#CC4450" />
+    <pixel x="13" r="221" g="68" b="200" hex="#DD44C8" />
+    <pixel x="14" r="238" g="68" b="80" hex="#EE4450" />
+    <pixel x="15" r="255" g="68" b="200" hex="#FF44C8" />
+  </row>
+  <row y="5">
+    <pixel x="0" r="0" g="85" b="200" hex="#0055C8" />
+    <pixel x="1" r="17" g="85" b="80" hex="#115550" />
+    <pixel x="2" r="34" g="85" b="200" hex="#2255C8" />
+    <pixel x="3" r="51" g="85" b="80" hex="#335550" />
+    <pixel x="4" r="68" g="85" b="200" hex="#4455C8" />
+    <pixel x="5" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="6" r="102" g="85" b="200" hex="#6655C8" />
+    <pixel x="7" r="119" g="85" b="80" hex="#775550" />
+    <pixel x="8" r="136" g="85" b="200" hex="#8855C8" />
+    <pixel x="9" r="153" g="85" b="80" hex="#995550" />
+    <pixel x="10" r="170" g="85" b="200" hex="#AA55C8" />
+    <pixel x="11" r="187" g="85" b="80" hex="#BB5550" />
+    <pixel x="12" r="204" g="85" b="200" hex="#CC55C8" />
+    <pixel x="13" r="221" g="85" b="80" hex="#DD5550" />
+    <pixel x="14" r="238" g="85" b="200" hex="#EE55C8" />
+    <pixel x="15" r="255" g="85" b="80" hex="#FF5550" />
+  </row>
+  <row y="6">
+    <pixel x="0" r="0" g="102" b="80" hex="#006650" />
+    <pixel x="1" r="17" g="102" b="200" hex="#1166C8" />
+    <pixel x="2" r="34" g="102" b="80" hex="#226650" />
+    <pixel x="3" r="51" g="102" b="200" hex="#3366C8" />
+    <pixel x="4" r="68" g="102" b="80" hex="#446650" />
+    <pixel x="5" r="85" g="102" b="200" hex="#5566C8" />
+    <pixel x="6" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="7" r="119" g="102" b="200" hex="#7766C8" />
+    <pixel x="8" r="136" g="102" b="80" hex="#886650" />
+    <pixel x="9" r="153" g="102" b="200" hex="#9966C8" />
+    <pixel x="10" r="170" g="102" b="80" hex="#AA6650" />
+    <pixel x="11" r="187" g="102" b="200" hex="#BB66C8" />
+    <pixel x="12" r="204" g="102" b="80" hex="#CC6650" />
+    <pixel x="13" r="221" g="102" b="200" hex="#DD66C8" />
+    <pixel x="14" r="238" g="102" b="80" hex="#EE6650" />
+    <pixel x="15" r="255" g="102" b="200" hex="#FF66C8" />
+  </row>
+  <row y="7">
+    <pixel x="0" r="0" g="119" b="200" hex="#0077C8" />
+    <pixel x="1" r="17" g="119" b="80" hex="#117750" />
+    <pixel x="2" r="34" g="119" b="200" hex="#2277C8" />
+    <pixel x="3" r="51" g="119" b="80" hex="#337750" />
+    <pixel x="4" r="68" g="119" b="200" hex="#4477C8" />
+    <pixel x="5" r="85" g="119" b="80" hex="#557750" />
+    <pixel x="6" r="102" g="119" b="200" hex="#6677C8" />
+    <pixel x="7" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="8" r="136" g="119" b="200" hex="#8877C8" />
+    <pixel x="9" r="153" g="119" b="80" hex="#997750" />
+    <pixel x="10" r="170" g="119" b="200" hex="#AA77C8" />
+    <pixel x="11" r="187" g="119" b="80" hex="#BB7750" />
+    <pixel x="12" r="204" g="119" b="200" hex="#CC77C8" />
+    <pixel x="13" r="221" g="119" b="80" hex="#DD7750" />
+    <pixel x="14" r="238" g="119" b="200" hex="#EE77C8" />
+    <pixel x="15" r="255" g="119" b="80" hex="#FF7750" />
+  </row>
+  <row y="8">
+    <pixel x="0" r="0" g="136" b="80" hex="#008850" />
+    <pixel x="1" r="17" g="136" b="200" hex="#1188C8" />
+    <pixel x="2" r="34" g="136" b="80" hex="#228850" />
+    <pixel x="3" r="51" g="136" b="200" hex="#3388C8" />
+    <pixel x="4" r="68" g="136" b="80" hex="#448850" />
+    <pixel x="5" r="85" g="136" b="200" hex="#5588C8" />
+    <pixel x="6" r="102" g="136" b="80" hex="#668850" />
+    <pixel x="7" r="119" g="136" b="200" hex="#7788C8" />
+    <pixel x="8" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="9" r="153" g="136" b="200" hex="#9988C8" />
+    <pixel x="10" r="170" g="136" b="80" hex="#AA8850" />
+    <pixel x="11" r="187" g="136" b="200" hex="#BB88C8" />
+    <pixel x="12" r="204" g="136" b="80" hex="#CC8850" />
+    <pixel x="13" r="221" g="136" b="200" hex="#DD88C8" />
+    <pixel x="14" r="238" g="136" b="80" hex="#EE8850" />
+    <pixel x="15" r="255" g="136" b="200" hex="#FF88C8" />
+  </row>
+  <row y="9">
+    <pixel x="0" r="0" g="153" b="200" hex="#0099C8" />
+    <pixel x="1" r="17" g="153" b="80" hex="#119950" />
+    <pixel x="2" r="34" g="153" b="200" hex="#2299C8" />
+    <pixel x="3" r="51" g="153" b="80" hex="#339950" />
+    <pixel x="4" r="68" g="153" b="200" hex="#4499C8" />
+    <pixel x="5" r="85" g="153" b="80" hex="#559950" />
+    <pixel x="6" r="102" g="153" b="200" hex="#6699C8" />
+    <pixel x="7" r="119" g="153" b="80" hex="#779950" />
+    <pixel x="8" r="136" g="153" b="200" hex="#8899C8" />
+    <pixel x="9" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="10" r="170" g="153" b="200" hex="#AA99C8" />
+    <pixel x="11" r="187" g="153" b="80" hex="#BB9950" />
+    <pixel x="12" r="204" g="153" b="200" hex="#CC99C8" />
+    <pixel x="13" r="221" g="153" b="80" hex="#DD9950" />
+    <pixel x="14" r="238" g="153" b="200" hex="#EE99C8" />
+    <pixel x="15" r="255" g="153" b="80" hex="#FF9950" />
+  </row>
+  <row y="10">
+    <pixel x="0" r="0" g="170" b="80" hex="#00AA50" />
+    <pixel x="1" r="17" g="170" b="200" hex="#11AAC8" />
+    <pixel x="2" r="34" g="170" b="80" hex="#22AA50" />
+    <pixel x="3" r="51" g="170" b="200" hex="#33AAC8" />
+    <pixel x="4" r="68" g="170" b="80" hex="#44AA50" />
+    <pixel x="5" r="85" g="170" b="200" hex="#55AAC8" />
+    <pixel x="6" r="102" g="170" b="80" hex="#66AA50" />
+    <pixel x="7" r="119" g="170" b="200" hex="#77AAC8" />
+    <pixel x="8" r="136" g="170" b="80" hex="#88AA50" />
+    <pixel x="9" r="153" g="170" b="200" hex="#99AAC8" />
+    <pixel x="10" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="11" r="187" g="170" b="200" hex="#BBAAC8" />
+    <pixel x="12" r="204" g="170" b="80" hex="#CCAA50" />
+    <pixel x="13" r="221" g="170" b="200" hex="#DDAAC8" />
+    <pixel x="14" r="238" g="170" b="80" hex="#EEAA50" />
+    <pixel x="15" r="255" g="170" b="200" hex="#FFAAC8" />
+  </row>
+  <row y="11">
+    <pixel x="0" r="0" g="187" b="200" hex="#00BBC8" />
+    <pixel x="1" r="17" g="187" b="80" hex="#11BB50" />
+    <pixel x="2" r="34" g="187" b="200" hex="#22BBC8" />
+    <pixel x="3" r="51" g="187" b="80" hex="#33BB50" />
+    <pixel x="4" r="68" g="187" b="200" hex="#44BBC8" />
+    <pixel x="5" r="85" g="187" b="80" hex="#55BB50" />
+    <pixel x="6" r="102" g="187" b="200" hex="#66BBC8" />
+    <pixel x="7" r="119" g="187" b="80" hex="#77BB50" />
+    <pixel x="8" r="136" g="187" b="200" hex="#88BBC8" />
+    <pixel x="9" r="153" g="187" b="80" hex="#99BB50" />
+    <pixel x="10" r="170" g="187" b="200" hex="#AABBC8" />
+    <pixel x="11" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="12" r="204" g="187" b="200" hex="#CCBBC8" />
+    <pixel x="13" r="221" g="187" b="80" hex="#DDBB50" />
+    <pixel x="14" r="238" g="187" b="200" hex="#EEBBC8" />
+    <pixel x="15" r="255" g="187" b="80" hex="#FFBB50" />
+  </row>
+  <row y="12">
+    <pixel x="0" r="0" g="204" b="80" hex="#00CC50" />
+    <pixel x="1" r="17" g="204" b="200" hex="#11CCC8" />
+    <pixel x="2" r="34" g="204" b="80" hex="#22CC50" />
+    <pixel x="3" r="51" g="204" b="200" hex="#33CCC8" />
+    <pixel x="4" r="68" g="204" b="80" hex="#44CC50" />
+    <pixel x="5" r="85" g="204" b="200" hex="#55CCC8" />
+    <pixel x="6" r="102" g="204" b="80" hex="#66CC50" />
+    <pixel x="7" r="119" g="204" b="200" hex="#77CCC8" />
+    <pixel x="8" r="136" g="204" b="80" hex="#88CC50" />
+    <pixel x="9" r="153" g="204" b="200" hex="#99CCC8" />
+    <pixel x="10" r="170" g="204" b="80" hex="#AACC50" />
+    <pixel x="11" r="187" g="204" b="200" hex="#BBCCC8" />
+    <pixel x="12" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="13" r="221" g="204" b="200" hex="#DDCCC8" />
+    <pixel x="14" r="238" g="204" b="80" hex="#EECC50" />
+    <pixel x="15" r="255" g="204" b="200" hex="#FFCCC8" />
+  </row>
+  <row y="13">
+    <pixel x="0" r="0" g="221" b="200" hex="#00DDC8" />
+    <pixel x="1" r="17" g="221" b="80" hex="#11DD50" />
+    <pixel x="2" r="34" g="221" b="200" hex="#22DDC8" />
+    <pixel x="3" r="51" g="221" b="80" hex="#33DD50" />
+    <pixel x="4" r="68" g="221" b="200" hex="#44DDC8" />
+    <pixel x="5" r="85" g="221" b="80" hex="#55DD50" />
+    <pixel x="6" r="102" g="221" b="200" hex="#66DDC8" />
+    <pixel x="7" r="119" g="221" b="80" hex="#77DD50" />
+    <pixel x="8" r="136" g="221" b="200" hex="#88DDC8" />
+    <pixel x="9" r="153" g="221" b="80" hex="#99DD50" />
+    <pixel x="10" r="170" g="221" b="200" hex="#AADDC8" />
+    <pixel x="11" r="187" g="221" b="80" hex="#BBDD50" />
+    <pixel x="12" r="204" g="221" b="200" hex="#CCDDC8" />
+    <pixel x="13" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="14" r="238" g="221" b="200" hex="#EEDDC8" />
+    <pixel x="15" r="255" g="221" b="80" hex="#FFDD50" />
+  </row>
+  <row y="14">
+    <pixel x="0" r="0" g="238" b="80" hex="#00EE50" />
+    <pixel x="1" r="17" g="238" b="200" hex="#11EEC8" />
+    <pixel x="2" r="34" g="238" b="80" hex="#22EE50" />
+    <pixel x="3" r="51" g="238" b="200" hex="#33EEC8" />
+    <pixel x="4" r="68" g="238" b="80" hex="#44EE50" />
+    <pixel x="5" r="85" g="238" b="200" hex="#55EEC8" />
+    <pixel x="6" r="102" g="238" b="80" hex="#66EE50" />
+    <pixel x="7" r="119" g="238" b="200" hex="#77EEC8" />
+    <pixel x="8" r="136" g="238" b="80" hex="#88EE50" />
+    <pixel x="9" r="153" g="238" b="200" hex="#99EEC8" />
+    <pixel x="10" r="170" g="238" b="80" hex="#AAEE50" />
+    <pixel x="11" r="187" g="238" b="200" hex="#BBEEC8" />
+    <pixel x="12" r="204" g="238" b="80" hex="#CCEE50" />
+    <pixel x="13" r="221" g="238" b="200" hex="#DDEEC8" />
+    <pixel x="14" r="255" g="0" b="0" hex="#FF0000" />
+    <pixel x="15" r="255" g="238" b="200" hex="#FFEEC8" />
+  </row>
+  <row y="15">
+    <pixel x="0" r="0" g="255" b="200" hex="#00FFC8" />
+    <pixel x="1" r="17" g="255" b="80" hex="#11FF50" />
+    <pixel x="2" r="34" g="255" b="200" hex="#22FFC8" />
+    <pixel x="3" r="51" g="255" b="80" hex="#33FF50" />
+    <pixel x="4" r="68" g="255" b="200" hex="#44FFC8" />
+    <pixel x="5" r="85" g="255" b="80" hex="#55FF50" />
+    <pixel x="6" r="102" g="255" b="200" hex="#66FFC8" />
+    <pixel x="7" r="119" g="255" b="80" hex="#77FF50" />
+    <pixel x="8" r="136" g="255" b="200" hex="#88FFC8" />
+    <pixel x="9" r="153" g="255" b="80" hex="#99FF50" />
+    <pixel x="10" r="170" g="255" b="200" hex="#AAFFC8" />
+    <pixel x="11" r="187" g="255" b="80" hex="#BBFF50" />
+    <pixel x="12" r="204" g="255" b="200" hex="#CCFFC8" />
+    <pixel x="13" r="221" g="255" b="80" hex="#DDFF50" />
+    <pixel x="14" r="238" g="255" b="200" hex="#EEFFC8" />
+    <pixel x="15" r="255" g="0" b="0" hex="#FF0000" />
+  </row>
+</image>

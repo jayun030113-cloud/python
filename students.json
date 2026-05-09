@@ -1,0 +1,20 @@
+[
+  {
+    "name":"민수",
+    "age":20,
+    "score":85,
+    "passed":true
+  },
+  {
+    "name":"지연",
+    "age":21,
+    "score":92,
+    "passed":true
+  },
+  {
+    "name":"현우",
+    "age":19,
+    "score":78,
+    "passed":false
+  }
+]

@@ -1,0 +1,2 @@
+Parquet file could not be created because pyarrow is unavailable in this environment.
+Error: ModuleNotFoundError: No module named 'pyarrow'

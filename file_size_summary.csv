@@ -1,0 +1,14 @@
+﻿file,size_bytes,kind
+README.md,2319,.md
+read_all_tile_formats.py,2053,.py
+tiles.json,53058,.json
+tiles.parquet_NOT_CREATED.txt,140,.txt
+tiles.pkl,16446,.pkl
+tiles.sqlite,28672,.sqlite
+tiles.xlsx,19251,.xlsx
+tiles.xml,15021,.xml
+tiles_array.npy,896,.npy
+tiles_custom_binary.tilebin,776,.tilebin
+tiles_hex_matrix.txt,2266,.txt
+tiles_rgb.raw,768,.raw
+tiles_source_image.png,284,.png
